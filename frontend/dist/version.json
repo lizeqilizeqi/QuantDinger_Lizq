@@ -1,0 +1,4 @@
+{
+  "uiBuild": "2026-04-21-6",
+  "note": "更新 dist 或调回测错误提示时，请同步提高此号，并在 index.html 的 meta qd-ui-build 中写入相同值。"
+}
